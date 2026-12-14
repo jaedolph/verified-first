@@ -34,7 +34,7 @@ markupsafe==3.0.4
     #   flask
     #   jinja2
     #   werkzeug
-psycopg==3.3.9
+psycopg==3.3.10
     # via verifiedfirst (pyproject.toml)
 psycopg-binary==3.3.9
     # via psycopg

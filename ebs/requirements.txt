@@ -48,7 +48,7 @@ sqlalchemy==2.1.10
     # via flask-sqlalchemy
 typing-extensions==4.16.0
     # via sqlalchemy
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 werkzeug==3.1.9
     # via
